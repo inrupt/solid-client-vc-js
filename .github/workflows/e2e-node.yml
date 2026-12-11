@@ -1,7 +1,13 @@
 name: End-to-end node tests
 
 on:
+  # main and the merge queue only: the job reads the ESS PodSpaces test
+  # credentials, so it never runs a pushed branch's own code. Pull requests
+  # are gated by these tests in the merge queue, after review.
   push:
+    branches:
+      - main
+      - "gh-readonly-queue/main/**"
 
 env:
   CI: true
