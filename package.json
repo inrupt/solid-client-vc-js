@@ -91,7 +91,7 @@
     "jose": "^6.3.1",
     "rdf-isomorphic": "^2.0.2",
     "rollup": "^4.9.1",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "ts-node": "^10.9.2",
     "typedoc": "^0.28.1",
     "typescript": "^6.0.3"
